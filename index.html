@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Virangana Home Health Care</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-icon"><i class="fas fa-heartbeat"></i></div>
+        <div class="logo-text">
+          <span class="logo-main">Virangana</span>
+          <span class="logo-sub">Home Health Care</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#appointment" class="nav-cta">Book Appointment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-shield-alt"></i> Trusted & Certified Care</div>
+      <h1 class="hero-heading">Professional Home Nursing<br/><span class="accent">Care at Your Doorstep</span></h1>
+      <p class="hero-sub">Compassionate, certified nurses and caregivers bringing hospital-grade healthcare directly to your home — so your loved ones heal in comfort and safety.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+        <a href="tel:8827750297" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Now</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Happy Families</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Expert Nurses</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Support</span></div>
+      </div>
+    </div>
+    <div class="hero-image-block">
+      <div class="hero-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=700&q=80" alt="Nurse caring for patient at home" loading="eager"/>
+        <div class="hero-img-badge"><i class="fas fa-star"></i> 4.9/5 Rating</div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2>Our Specialized <span class="accent">Services</span></h2>
+        <p>Expert home healthcare services tailored to your needs — delivered with care, dignity and professionalism.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon" style="--c:#2563eb;">
+            <i class="fas fa-user-nurse"></i>
+          </div>
+          <h3>Home Nursing Care</h3>
+          <p>Skilled registered nurses visit your home for wound care, medication administration, IV therapy and post-operative recovery support.</p>
+          <a href="#appointment" class="card-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="--c:#059669;">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <h3>Elderly Care</h3>
+          <p>Dedicated caregivers provide companionship, daily assistance, mobility support and health monitoring for senior family members.</p>
+          <a href="#appointment" class="card-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="--c:#dc2626;">
+            <i class="fas fa-procedures"></i>
+          </div>
+          <h3>ICU at Home</h3>
+          <p>Critical care nursing with ventilator management, cardiac monitoring and intensive medical support in the comfort of your home.</p>
+          <a href="#appointment" class="card-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="--c:#7c3aed;">
+            <i class="fas fa-running"></i>
+          </div>
+          <h3>Physiotherapy</h3>
+          <p>Certified physiotherapists help patients recover mobility, strength and independence through customised rehabilitation plans.</p>
+          <a href="#appointment" class="card-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon" style="--c:#d97706;">
+            <i class="fas fa-baby"></i>
+          </div>
+          <h3>Mother & Baby Care</h3>
+          <p>Post-natal nursing support for new mothers and newborns — lactation help, infant care guidance and postnatal recovery assistance.</p>
+          <a href="#appointment" class="card-link">Book Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card service-card--cta">
+          <i class="fas fa-phone-volume cta-icon"></i>
+          <h3>Need a Custom Plan?</h3>
+          <p>Every patient is unique. Contact us and we'll design a personalised care package for your family.</p>
+          <a href="tel:8827750297" class="btn btn-primary btn-sm"><i class="fas fa-phone-alt"></i> 8827750297</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-image-block">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Healthcare team" class="about-img"/>
+        <div class="about-badge">
+          <i class="fas fa-award"></i>
+          <div><strong>Certified</strong><span>Healthcare Provider</span></div>
+        </div>
+        <div class="about-years"><span>5+</span><small>Years of Trusted Service</small></div>
+      </div>
+      <div class="about-content">
+        <span class="section-tag">Who We Are</span>
+        <h2>Compassionate Care, <span class="accent">Right at Home</span></h2>
+        <p class="about-lead">Virangana Home Health Care was founded with a single mission: to bring professional, hospital-grade medical care into the homes of patients who need it most.</p>
+        <p>We understand that healing is faster and more comfortable in a familiar environment. Our team of trained nurses, caregivers and therapists are handpicked for their clinical expertise and their warmth. Every care plan is personalised, every patient is treated with dignity, and every family is kept informed at every step.</p>
+        <ul class="about-features">
+          <li><i class="fas fa-check-circle"></i> All staff are background-verified and certified</li>
+          <li><i class="fas fa-check-circle"></i> Strict infection-control and safety protocols</li>
+          <li><i class="fas fa-check-circle"></i> Transparent pricing — no hidden charges</li>
+          <li><i class="fas fa-check-circle"></i> Regular supervisor check-ins and quality audits</li>
+        </ul>
+        <a href="#appointment" class="btn btn-primary">Get Started Today</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header section-header--light">
+        <span class="section-tag section-tag--light">Our Promise</span>
+        <h2>Why Families <span class="accent-light">Choose Us</span></h2>
+        <p>We go beyond healthcare — we become a trusted extension of your family's support system.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-clock"></i></div>
+          <h4>24/7 Support</h4>
+          <p>Round-the-clock availability for urgent care needs, queries and emergency response — any hour, any day.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-user-md"></i></div>
+          <h4>Trained Nurses</h4>
+          <p>Every nurse is registered, certified and undergoes rigorous training and orientation before joining our team.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h4>Affordable Care</h4>
+          <p>Premium quality healthcare at fair, transparent rates — because good health should be accessible to all families.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-heart"></i></div>
+          <h4>Trusted by Families</h4>
+          <p>Hundreds of families across the region have put their trust in us, and we honour that trust every single day.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-file-medical"></i></div>
+          <h4>Personalised Plans</h4>
+          <p>Care plans tailored to each patient's unique medical history, requirements and family preferences.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-shield-virus"></i></div>
+          <h4>Safe & Hygienic</h4>
+          <p>All equipment is sterilised and our staff follows strict infection-prevention protocols on every visit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What People Say</span>
+        <h2>Families Who <span class="accent">Trust Us</span></h2>
+        <p>Real stories from real families whose lives we've been privileged to support.</p>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testi-text">"The nurse who cared for my mother after her hip surgery was incredibly skilled and kind. She explained everything patiently and my mother recovered faster than expected. Virangana gave us total peace of mind."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--blue);">R</div>
+            <div>
+              <strong>Rajesh Sharma</strong>
+              <span>Gwalior, MP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testi-text">"We hired their ICU at home service for my father. The team arrived within hours with all necessary equipment and the level of care was extraordinary — exactly like a hospital but at home. I'm forever grateful."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--green);">P</div>
+            <div>
+              <strong>Priya Verma</strong>
+              <span>Gwalior, MP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testi-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testi-text">"Their mother and baby care service was a blessing for us as first-time parents. The nurse was gentle, professional and taught us so much. Highly recommend Virangana to every new family!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#7c3aed;">A</div>
+            <div>
+              <strong>Anjali Tiwari</strong>
+              <span>Gwalior, MP</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== APPOINTMENT FORM ========== -->
+  <section class="appointment" id="appointment">
+    <div class="container">
+      <div class="appt-wrapper">
+        <div class="appt-info">
+          <span class="section-tag section-tag--light">Get Started</span>
+          <h2>Book an <span class="accent-light">Appointment</span></h2>
+          <p>Fill in the form and our care coordinator will call you back within 30 minutes to confirm your appointment and discuss your requirements.</p>
+          <ul class="appt-perks">
+            <li><i class="fas fa-check"></i> Free consultation call</li>
+            <li><i class="fas fa-check"></i> Same-day service available</li>
+            <li><i class="fas fa-check"></i> No advance payment required</li>
+            <li><i class="fas fa-check"></i> Flexible scheduling</li>
+          </ul>
+          <div class="appt-phone">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <small>Call directly</small>
+              <strong><a href="tel:8827750297">8827750297</a></strong>
+            </div>
+          </div>
+        </div>
+        <div class="appt-form-block">
+          <form class="appt-form" id="apptForm" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label for="name"><i class="fas fa-user"></i> Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required/>
+            </div>
+            <div class="form-group">
+              <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Your mobile number" required/>
+            </div>
+            <div class="form-group">
+              <label for="service"><i class="fas fa-stethoscope"></i> Select Service</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Choose a service…</option>
+                <option>Home Nursing Care</option>
+                <option>Elderly Care</option>
+                <option>ICU at Home</option>
+                <option>Physiotherapy</option>
+                <option>Mother &amp; Baby Care</option>
+                <option>Other / Custom Plan</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message"><i class="fas fa-comment-medical"></i> Additional Notes (optional)</label>
+              <textarea id="message" name="message" rows="3" placeholder="Any specific requirements or medical details…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-calendar-check"></i> Book My Appointment
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h4>Appointment Requested!</h4>
+            <p>Our team will call you within 30 minutes to confirm.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2>Contact <span class="accent">Us</span></h2>
+        <p>We're always here to help. Reach out via phone, visit us, or drop us a message.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:8827750297">+91 88277 50297</a>
+              <small>Available 24/7</small>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Address</h4>
+              <p>Gwalior, Madhya Pradesh, India</p>
+              <small>Home visits across the city</small>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:care@viranganahealthcare.in">care@viranganahealthcare.in</a>
+              <small>We reply within 2 hours</small>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon–Sun: 24 Hours</p>
+              <small>Emergency care always available</small>
+            </div>
+          </div>
+        </div>
+        <div class="map-block">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d228817.76700395474!2d77.99868674999999!3d26.2183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3976c5d7a7b2ee75%3A0xa78b6e1c05c7b8cd!2sGwalior%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1699900000000"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Gwalior Map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon logo-icon--sm"><i class="fas fa-heartbeat"></i></div>
+            <div class="logo-text">
+              <span class="logo-main">Virangana</span>
+              <span class="logo-sub">Home Health Care</span>
+            </div>
+          </div>
+          <p>Bringing compassionate, professional healthcare to your home. Because you deserve to heal in comfort.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#services">Home Nursing Care</a></li>
+            <li><a href="#services">Elderly Care</a></li>
+            <li><a href="#services">ICU at Home</a></li>
+            <li><a href="#services">Physiotherapy</a></li>
+            <li><a href="#services">Mother &amp; Baby Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-phone-alt"></i> <a href="tel:8827750297">+91 88277 50297</a></p>
+          <p><i class="fas fa-map-marker-alt"></i> Gwalior, Madhya Pradesh</p>
+          <p><i class="fas fa-envelope"></i> care@viranganahealthcare.in</p>
+          <p><i class="fas fa-clock"></i> 24/7 Available</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Virangana Home Health Care. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color:#ef4444;"></i> for better healthcare</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+
+  <script>
+    // Sticky navbar + scroll effects
+    const navbar = document.getElementById('navbar');
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+      backToTop.classList.toggle('visible', window.scrollY > 400);
+    });
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      hamburger.classList.remove('active');
+    }));
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+
+    // Active nav link
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+      document.querySelectorAll('.nav-link').forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+      });
+    });
+
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('apptForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'flex';
+    }
+
+    // Fade-in on scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); observer.unobserve(en.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.service-card, .why-card, .testimonial-card, .contact-card, .about-content, .about-image-block').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
